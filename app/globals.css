@@ -3,6 +3,35 @@
 @tailwind utilities;
 
 @layer base {
+  h1 {
+    font-size: 1.8em;
+    padding-bottom: 1em;
+  }
+  h2 {
+    font-size: 1.6em;
+    padding-bottom: .6em;
+  }
+  h3 {
+    font-size: 1.4em;
+    padding-bottom: .6em;
+  }
+  h4 {
+    font-size: 1.2em;
+    padding-bottom: .6em;
+  }
+  h5 {
+    font-size: 1em;
+    padding-bottom: .6em;
+  }
+  p {
+    font-size: .8em;
+    padding-bottom: .8em;
+  }
+  a {
+    color: var(--color-blue-600);
+    text-decoration-line: underline;
+  }
+
   :root {
     --background: 0 0% 100%;
     --foreground: 0 0% 3.9%;
